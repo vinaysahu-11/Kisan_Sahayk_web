@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kisan Sahayak | Smart Farm Support</title>
+    <meta
+      name="description"
+      content="Kisan Sahayak is a clean, modern landing page for farm support, crop guidance, and weather updates."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <a class="brand" href="#home" aria-label="Kisan Sahayak home">
+          <span id="brandName">Kisan Sahayak</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Primary"></nav>
+
+        <a class="login-btn" href="/auth">Login</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero section-pad">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="hero-chips" id="heroChips"></div>
+            <h1 id="heroTitle">Empowering Farmers with Smart Agriculture Technology</h1>
+            <p class="hero-text" id="heroDescription">
+              AI-powered farming, real-time mandi prices, transport, labour, and marketplace
+              intelligence — all in one platform.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="/auth" id="primaryCta">Get Started</a>
+              <a class="btn btn-secondary" href="#footer" id="secondaryCta">Download App</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Farmer technology preview">
+            <div class="hero-visual-frame">
+              <div class="hero-visual-scene">
+                <div class="sun"></div>
+                <div class="field field-back"></div>
+                <div class="field field-front"></div>
+                <div class="farmer-shadow"></div>
+                <div class="phone"></div>
+              </div>
+              <div class="hero-banner" id="heroBanner">
+                <span id="heroBannerLabel">LIVE MANDI PRICE</span>
+                <strong><span id="heroBannerCrop">Wheat</span>: <span id="heroBannerPrice">₹2,125/Qtl</span></strong>
+                <em id="heroBannerChange">+2.4%</em>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad section-soft" id="modules">
+        <div class="container">
+          <div class="section-heading center">
+            <h2 id="modulesTitle">Precision Farming Modules</h2>
+            <p id="modulesDescription">
+              Engineered to give you total control over your agricultural lifecycle with
+              cutting-edge AI and real-time data.
+            </p>
+          </div>
+
+          <div class="module-feature-grid" id="moduleFeatureGrid"></div>
+          <div class="module-mini-grid" id="moduleMiniGrid"></div>
+        </div>
+      </section>
+
+      <section class="section-pad section-alt" id="steps">
+        <div class="container steps-grid">
+          <div class="steps-copy">
+            <h2 id="stepsTitle">Getting Started is Simple</h2>
+            <p id="stepsDescription">
+              We designed our platform to be accessible for everyone, regardless of technical
+              expertise.
+            </p>
+            <div class="steps-list" id="stepsList"></div>
+          </div>
+
+          <div class="steps-visual">
+            <div class="steps-visual-frame">
+              <div class="seedlings"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" id="trust">
+        <div class="container trust-grid">
+          <div class="trust-copy">
+            <h2 id="trustTitle">Trusted by the Backbone of our Nation</h2>
+            <p id="trustQuote">
+              Since I started using Kisan Sahayak, my harvest yield increased by 22% and I saved
+              over ₹15,000 in transport costs last season alone.
+            </p>
+
+            <div class="quote-card">
+              <div class="avatar">RK</div>
+              <div>
+                <strong id="trustAuthorName">Rajesh Kumar</strong>
+                <span id="trustAuthorRole">Lead Farmer, Haryana Cluster</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trust-stats" id="trustStats"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <strong id="footerBrand">Kisan Sahayak</strong>
+          <p id="footerSummary">
+            Digital precision for traditional wisdom. Empowering the global agricultural
+            community with modern tools.
+          </p>
+          <div class="footer-icons" aria-label="social links">
+            <span>◎</span>
+            <span>◉</span>
+          </div>
+        </div>
+
+        <div>
+          <h3>Platform</h3>
+          <ul id="platformLinks"></ul>
+        </div>
+
+        <div>
+          <h3>Support</h3>
+          <ul id="supportLinks"></ul>
+        </div>
+
+        <div>
+          <h3>Get the App</h3>
+          <div class="store-badges">
+            <a href="#home" class="store-badge">Get it on<br /><strong>Google Play</strong></a>
+            <a href="#home" class="store-badge dark">Download on the<br /><strong>App Store</strong></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <small>© 2024 Kisan Sahayak. Cultivating digital precision.</small>
+        <div class="languages">English (India) <span>हिन्दी</span></div>
+      </div>
+    </footer>
+  </body>
+</html>

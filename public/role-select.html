@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kisan Sahayak | Choose Your Path</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/role-select-style.css" />
+    <script defer src="/role-select.js"></script>
+  </head>
+
+  <body>
+    <div class="role-select-container">
+      <!-- SUCCESS BADGE -->
+      <div class="success-badge">✔ Login Successful</div>
+
+      <!-- HEADING -->
+      <div class="header-section">
+        <h1 class="main-heading">Choose Your Path</h1>
+        <p class="subheading">
+          Select how you want to interact with the Kisan Sahayak ecosystem. Your journey starts
+          here.
+        </p>
+      </div>
+
+      <!-- CARDS GRID -->
+      <div class="cards-grid">
+        <!-- FARMER CARD (DEFAULT SELECTED) -->
+        <div class="role-card farmer-card selected" data-role="farmer">
+          <div class="card-header">
+            <div class="card-icon-wrapper farmer-icon">🚜</div>
+          </div>
+          <h2 class="card-title">Farmer</h2>
+          <p class="card-description">
+            Grow your farm with AI insights, real-time mandi prices, and smart tools.
+          </p>
+          <button class="card-button farmer-button">
+            Select & Continue
+            <span class="btn-arrow">→</span>
+          </button>
+          <div class="selected-badge">✓ Selected</div>
+        </div>
+
+        <!-- PARTNER CARD (LOCKED) -->
+        <div class="role-card partner-card locked" data-role="partner">
+          <div class="card-header">
+            <div class="card-icon-wrapper partner-icon">🤝</div>
+          </div>
+          <h2 class="card-title">Partner</h2>
+          <p class="card-description">
+            Collaborate as a logistics provider, labour contractor, or agricultural expert.
+          </p>
+          <button class="card-button locked-button" disabled>Coming Soon</button>
+          <div class="lock-badge">🔒 Locked</div>
+        </div>
+
+        <!-- BUYER CARD (LOCKED) -->
+        <div class="role-card buyer-card locked" data-role="buyer">
+          <div class="card-header">
+            <div class="card-icon-wrapper buyer-icon">🛒</div>
+          </div>
+          <h2 class="card-title">Buyer</h2>
+          <p class="card-description">
+            Source high-quality produce directly from farmers with transparent pricing.
+          </p>
+          <button class="card-button locked-button" disabled>Coming Soon</button>
+          <div class="lock-badge">🔒 Locked</div>
+        </div>
+      </div>
+
+      <!-- HELP TEXT -->
+      <div class="help-section">
+        <span class="help-icon">ℹ️</span>
+        <span class="help-text">Need help choosing?</span>
+      </div>
+    </div>
+  </body>
+</html>

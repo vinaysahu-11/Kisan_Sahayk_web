@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kisan Sahayak | Farmer Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/dashboard-style.css" />
+    <script defer src="/dashboard.js"></script>
+  </head>
+
+  <body>
+    <div class="dashboard-layout">
+      <!-- LEFT SIDEBAR -->
+      <aside class="sidebar">
+        <!-- Logo Section -->
+        <div class="sidebar-header">
+          <div class="logo-container">
+            <div class="logo-icon">🌾</div>
+            <div>
+              <div class="logo-text">Kisan Sahayak</div>
+              <div class="logo-subtitle">Premium Agriculture</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Items -->
+        <nav class="sidebar-menu">
+          <a href="#" class="menu-item active" data-menu="dashboard">
+            <span class="menu-icon">📊</span>
+            <span class="menu-label">Dashboard</span>
+          </a>
+          <a href="#" class="menu-item" data-menu="ai">
+            <span class="menu-icon">🤖</span>
+            <span class="menu-label">AI Assistant</span>
+          </a>
+          <a href="#" class="menu-item" data-menu="mandi">
+            <span class="menu-icon">₹</span>
+            <span class="menu-label">Mandi Prices</span>
+          </a>
+          <a href="#" class="menu-item" data-menu="weather">
+            <span class="menu-icon">☁️</span>
+            <span class="menu-label">Weather Intelligence</span>
+          </a>
+          <a href="#" class="menu-item" data-menu="marketplace">
+            <span class="menu-icon">🛒</span>
+            <span class="menu-label">Marketplace</span>
+          </a>
+          <a href="#" class="menu-item" data-menu="transport">
+            <span class="menu-icon">🚚</span>
+            <span class="menu-label">Transport</span>
+          </a>
+          <a href="#" class="menu-item" data-menu="labour">
+            <span class="menu-icon">👥</span>
+            <span class="menu-label">Labour</span>
+          </a>
+          <a href="#" class="menu-item" data-menu="wallet">
+            <span class="menu-icon">💳</span>
+            <span class="menu-label">Wallet</span>
+          </a>
+        </nav>
+
+        <!-- Support Button -->
+        <button class="support-btn">Get Support</button>
+
+        <!-- Profile Section -->
+        <div class="sidebar-profile">
+          <div class="profile-avatar">RK</div>
+          <div class="profile-info">
+            <div class="profile-name">Rajesh Kumar</div>
+            <div class="profile-region">Punjab Region</div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content" id="main-content">
+        <!-- DASHBOARD VIEW (DEFAULT) -->
+        <div class="view" id="dashboard-view">
+          <!-- Header -->
+          <header class="dashboard-header">
+            <div class="header-left">
+              <h1 class="welcome-heading">Welcome back, Rajesh</h1>
+              <p class="header-subtext">Amritsar District, Sector 4B • <span id="current-date">Monday, 24 June</span></p>
+            </div>
+
+            <div class="wallet-card">
+              <div class="wallet-icon">💰</div>
+              <div class="wallet-content">
+                <div class="wallet-label">Wallet Balance</div>
+                <div class="wallet-amount">₹14,580.00</div>
+              </div>
+              <button class="wallet-add">+</button>
+            </div>
+          </header>
+
+          <!-- Main Grid -->
+          <div class="dashboard-grid">
+          <!-- Left Column -->
+          <div class="grid-column">
+            <!-- AI Assistant Card -->
+            <div class="card ai-card">
+              <div class="card-header">
+                <h2 class="card-title">Kisan AI Assistant</h2>
+                <span class="online-badge">🟢 Online</span>
+              </div>
+
+              <div class="chat-container">
+                <div class="chat-message bot-message">
+                  <p>Hello Rajesh! 👋 How can I help with your farm today?</p>
+                </div>
+                <div class="chat-message user-message">
+                  <p>What's the best time to plant wheat this season?</p>
+                </div>
+                <div class="chat-message bot-message">
+                  <p>Based on your location and weather patterns, I recommend planting between late September and early October for optimal yield. 📅</p>
+                </div>
+              </div>
+
+              <div class="chat-input-wrapper">
+                <input
+                  type="text"
+                  class="chat-input"
+                  placeholder="Ask anything about your crops..."
+                />
+                <button class="chat-send">→</button>
+              </div>
+            </div>
+
+            <!-- Weather Card -->
+            <div class="card weather-card">
+              <div class="card-header">
+                <h2 class="card-title">Today's Forecast</h2>
+              </div>
+              <div class="weather-content">
+                <div class="weather-temp">32° / 24°</div>
+                <div class="weather-condition">Light Rain Expected</div>
+                <div class="weather-stats">
+                  <div class="weather-stat">
+                    <span class="stat-icon">💧</span>
+                    <div>
+                      <div class="stat-label">Humidity</div>
+                      <div class="stat-value">78%</div>
+                    </div>
+                  </div>
+                  <div class="weather-stat">
+                    <span class="stat-icon">💨</span>
+                    <div>
+                      <div class="stat-label">Wind</div>
+                      <div class="stat-value">12 km/h</div>
+                    </div>
+                  </div>
+                  <div class="weather-stat">
+                    <span class="stat-icon">☀️</span>
+                    <div>
+                      <div class="stat-label">UV Index</div>
+                      <div class="stat-value">High</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="grid-column">
+            <!-- Mandi Trends Card -->
+            <div class="card mandi-card">
+              <div class="card-header">
+                <h2 class="card-title">Mandi Trends</h2>
+                <a href="#" class="view-all-link">View All →</a>
+              </div>
+
+              <div class="mandi-list">
+                <div class="mandi-item">
+                  <div class="mandi-icon">🌾</div>
+                  <div class="mandi-details">
+                    <div class="mandi-name">Wheat</div>
+                    <div class="mandi-location">Amritsar Mandi</div>
+                  </div>
+                  <div class="mandi-price">
+                    <div class="price">₹2,450/q</div>
+                    <div class="price-change positive">+2.4%</div>
+                  </div>
+                </div>
+
+                <div class="mandi-item">
+                  <div class="mandi-icon">🍚</div>
+                  <div class="mandi-details">
+                    <div class="mandi-name">Basmati Rice</div>
+                    <div class="mandi-location">Rural Mandi</div>
+                  </div>
+                  <div class="mandi-price">
+                    <div class="price">₹4,200/q</div>
+                    <div class="price-change negative">-0.8%</div>
+                  </div>
+                </div>
+
+                <div class="mandi-item">
+                  <div class="mandi-icon">🌻</div>
+                  <div class="mandi-details">
+                    <div class="mandi-name">Mustard Seed</div>
+                    <div class="mandi-location">Amritsar Mandi</div>
+                  </div>
+                  <div class="mandi-price">
+                    <div class="price">₹5,100/q</div>
+                    <div class="price-change positive">+1.2%</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Field Intelligence Card -->
+            <div class="card field-card">
+              <div class="card-header">
+                <h2 class="card-title">Field Intelligence</h2>
+              </div>
+
+              <div class="fields-grid">
+                <div class="field-item">
+                  <div class="field-image field-a">
+                    <div class="field-overlay">Main Field A-1</div>
+                    <div class="field-status">Soil Moisture: Optimal</div>
+                  </div>
+                </div>
+
+                <div class="field-item">
+                  <div class="field-image field-b">
+                    <div class="field-overlay">Vegetable Patch</div>
+                    <div class="field-status">Pest Alert: Low Risk</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alerts & Notifications Section -->
+        <section class="alerts-section">
+          <h2 class="section-title">Alerts & Notifications</h2>
+
+          <div class="alerts-grid">
+            <div class="alert-card alert-warning">
+              <div class="alert-icon">⚠️</div>
+              <div class="alert-content">
+                <div class="alert-title">Locust Warning Issued</div>
+                <div class="alert-description">Locust swarm detected in neighboring districts. Apply preventive measures.</div>
+              </div>
+              <div class="alert-time">2h ago</div>
+            </div>
+
+            <div class="alert-card alert-success">
+              <div class="alert-icon">✓</div>
+              <div class="alert-content">
+                <div class="alert-title">New Buyer Inquiry</div>
+                <div class="alert-description">A buyer is interested in 50 quintals of your wheat harvest.</div>
+              </div>
+              <div class="alert-time">4h ago</div>
+            </div>
+
+            <div class="alert-card alert-info">
+              <div class="alert-icon">ℹ️</div>
+              <div class="alert-content">
+                <div class="alert-title">PM-Kisan Subsidy Update</div>
+                <div class="alert-description">Your latest subsidy payment of ₹2,000 has been processed successfully.</div>
+              </div>
+              <div class="alert-time">1d ago</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+          <div class="footer-left">© 2024 Kisan Sahayak. Cultivating digital precision.</div>
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Farmer Support</a>
+          </div>
+        </footer>
+        </div>
+        <!-- END DASHBOARD VIEW -->
+
+        <!-- WEATHER INTELLIGENCE VIEW -->
+        <div class="view" id="weather-view" style="display: none;">
+          <div class="weather-intel-header">
+            <div class="weather-intel-brand">Kisan Sahayak</div>
+
+            <div class="weather-intel-search-wrap">
+              <span class="weather-intel-search-icon">🔍</span>
+              <input
+                type="text"
+                class="weather-intel-search"
+                placeholder="Search analytics, fields, or trends..."
+              />
+            </div>
+
+            <div class="weather-intel-actions">
+              <button class="weather-intel-icon-btn" aria-label="Notifications">🔔</button>
+              <button class="weather-intel-avatar" aria-label="Profile">👨🏽</button>
+            </div>
+          </div>
+
+          <div class="weather-hero-card">
+            <div class="weather-hero-content">
+              <div class="weather-hero-location">📍 Amritsar District, Sector 4B</div>
+
+              <div class="weather-hero-main-row">
+                <div class="weather-hero-temp">32°</div>
+                <div class="weather-hero-details">
+                  <div class="weather-hero-condition">Clear Skies</div>
+                  <div class="weather-hero-range">H: 34°  L: 26°</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="weather-hero-glass-card">
+              <div class="weather-glass-item">
+                <div class="weather-glass-label">Humidity</div>
+                <div class="weather-glass-value">42%</div>
+              </div>
+              <div class="weather-glass-item">
+                <div class="weather-glass-label">Wind</div>
+                <div class="weather-glass-value">12 km/h</div>
+              </div>
+              <div class="weather-glass-item">
+                <div class="weather-glass-label">UV Index</div>
+                <div class="weather-glass-value">6 High</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="precision-forecast-header">
+            <h2>Precision Forecast</h2>
+            <a href="#" class="precision-link">Detailed View →</a>
+          </div>
+
+          <div class="precision-forecast-row" id="forecastRow">
+            <button class="forecast-day-card" data-day="mon">
+              <div class="forecast-day">Mon</div>
+              <div class="forecast-icon">☀️</div>
+              <div class="forecast-temp">32°</div>
+              <div class="forecast-low">26°</div>
+            </button>
+
+            <button class="forecast-day-card active" data-day="tue">
+              <div class="forecast-day">Tue</div>
+              <div class="forecast-icon">🌧️</div>
+              <div class="forecast-temp">28°</div>
+              <div class="forecast-low">22°</div>
+            </button>
+
+            <button class="forecast-day-card" data-day="wed">
+              <div class="forecast-day">Wed</div>
+              <div class="forecast-icon">🌤️</div>
+              <div class="forecast-temp">30°</div>
+              <div class="forecast-low">24°</div>
+            </button>
+
+            <button class="forecast-day-card" data-day="thu">
+              <div class="forecast-day">Thu</div>
+              <div class="forecast-icon">☀️</div>
+              <div class="forecast-temp">33°</div>
+              <div class="forecast-low">27°</div>
+            </button>
+
+            <button class="forecast-day-card" data-day="fri">
+              <div class="forecast-day">Fri</div>
+              <div class="forecast-icon">☁️</div>
+              <div class="forecast-temp">31°</div>
+              <div class="forecast-low">25°</div>
+            </button>
+
+            <button class="forecast-day-card" data-day="sat">
+              <div class="forecast-day">Sat</div>
+              <div class="forecast-icon">☀️</div>
+              <div class="forecast-temp">34°</div>
+              <div class="forecast-low">28°</div>
+            </button>
+          </div>
+
+          <button class="quick-report-btn">📋 Quick Farm Report</button>
+
+          <div class="advisories-head">
+            <h2>Smart Field Advisories</h2>
+            <p>AI-driven insights based on hyper-local satellite data</p>
+          </div>
+
+          <div class="advisories-grid">
+            <article class="advisory-card advisory-danger">
+              <div class="advisory-icon">💧</div>
+              <div class="advisory-content">
+                <h3>Irrigation Warning</h3>
+                <p>
+                  Avoid irrigation today due to expected moderate rain tomorrow (Tue). Excess water
+                  may lead to nitrogen leaching in your wheat fields.
+                </p>
+                <div class="advisory-footer">
+                  <span class="advisory-impact danger">HIGH IMPACT</span>
+                  <span class="advisory-updated">Updated 1h ago</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="advisory-card advisory-success">
+              <div class="advisory-icon">🧪</div>
+              <div class="advisory-content">
+                <h3>Ideal Fertilizer Window</h3>
+                <p>
+                  Winds are low (&lt;8km/h) for the next 6 hours. This is the ideal window for
+                  foliar application of fertilizers to maximize absorption.
+                </p>
+                <div class="advisory-footer">
+                  <span class="advisory-impact success">ACTIONABLE</span>
+                  <span class="advisory-updated">Updated 24m ago</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <article class="pest-outlook-card">
+            <div class="pest-outlook-image" role="img" aria-label="Aerial crop field"></div>
+
+            <div class="pest-outlook-content">
+              <span class="risk-pill">Disease Risk: Low</span>
+              <h2>Pest &amp; Disease Outlook</h2>
+              <p>
+                Current humidity levels and temperature cycles are unfavorable for the development
+                of <strong><em>Yellow Rust.</em></strong> Continue standard monitoring protocols but no
+                immediate fungicide application is required.
+              </p>
+
+              <div class="pest-metrics">
+                <div class="pest-metric">
+                  <div class="metric-title">Spore Germination Risk</div>
+                  <div class="metric-value">12% - Negligible</div>
+                </div>
+                <div class="pest-metric">
+                  <div class="metric-title">Historical Comparison</div>
+                  <div class="metric-value">15% Lower</div>
+                  <div class="metric-sub">than 5-year average</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <!-- END WEATHER INTELLIGENCE VIEW -->
+
+        <!-- AI ASSISTANT VIEW -->
+        <div class="view" id="ai-view" style="display: none;">
+          <div class="krishi-ai-layout">
+            <div class="krishi-ai-header">
+              <div class="krishi-header-left">
+                <div class="krishi-brand">Kisan Sahayak</div>
+                <div class="krishi-subtitle">Digital Curator</div>
+              </div>
+
+              <div class="krishi-header-center">
+                <h1>AI Krishi Mitra</h1>
+                <button class="krishi-lang-btn">🌐 English ⌄</button>
+              </div>
+            </div>
+
+            <div class="krishi-chat-scroll" id="krishiChatScroll">
+              <div class="krishi-message-row bot">
+                <div class="krishi-avatar ai">🤖</div>
+                <div class="krishi-msg-wrap">
+                  <div class="krishi-bubble bot-bubble">
+                    Namaste Rajesh! I am your AI Krishi Mitra. How can I help your farm today? I can analyze soil, suggest crops, or help with pest control.
+                  </div>
+                  <div class="krishi-time">10:30 AM</div>
+                </div>
+              </div>
+
+              <div class="krishi-message-row user">
+                <div class="krishi-msg-wrap">
+                  <div class="krishi-bubble user-bubble">
+                    I am planning to sow Wheat this season in Punjab. Can you give me some high-yield tips and suggest a medicine for rust disease?
+                  </div>
+                  <div class="krishi-time right">10:32 AM</div>
+                </div>
+                <div class="krishi-avatar user">👤</div>
+              </div>
+
+              <div class="krishi-message-row bot">
+                <div class="krishi-avatar ai">🤖</div>
+                <div class="krishi-msg-wrap">
+                  <div class="krishi-bubble bot-bubble">
+                    Excellent choice. For Punjab's soil, Wheat (Kanak) shows great potential this year. Here is a curated guide for you:
+                  </div>
+                </div>
+              </div>
+
+              <div class="krishi-content-grid">
+                <article class="krishi-card tips-card">
+                  <div class="tips-title">🌾 Wheat High Yield Tips</div>
+                  <ul class="tips-list">
+                    <li>✅ Opt for HD-3086 or PBW-550 varieties for 15% higher resistance.</li>
+                    <li>✅ First irrigation should be at CRI stage (21 days after sowing).</li>
+                    <li>✅ Apply Urea in three split doses for maximum nitrogen uptake.</li>
+                  </ul>
+                </article>
+
+                <article class="krishi-card pesticide-card">
+                  <div class="pesticide-image"></div>
+                  <div class="pesticide-content">
+                    <div class="pesticide-tag">Recommended Pesticide</div>
+                    <h3>Propiconazole 25% EC</h3>
+                    <p>Effective against Yellow &amp; Brown Rust</p>
+                    <div class="pesticide-footer">
+                      <span class="pesticide-price">₹450.00 / L</span>
+                      <button class="buy-now-btn">Buy Now</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <article class="krishi-card service-card">
+                <div class="service-main">
+                  <div class="service-pin">📍</div>
+                  <div>
+                    <h3>Punjab Agri-Solutions Center</h3>
+                    <p>2.4 km • Verified • Open now</p>
+                  </div>
+                </div>
+
+                <div class="service-pills">
+                  <button class="service-pill">🧪 Soil Test</button>
+                  <button class="service-pill">🦠 Disease Scan</button>
+                  <button class="service-pill">📈 Price Prediction</button>
+                  <button class="service-pill">💧 Irrigation Plan</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="krishi-input-bar">
+              <input
+                type="text"
+                id="krishiInput"
+                placeholder="Ask your Krishi Mitra anything..."
+              />
+              <button class="input-icon-btn" title="Upload image">🖼️</button>
+              <button class="input-icon-btn" title="Voice input">🎤</button>
+              <button class="krishi-send-btn" id="krishiSendBtn" title="Send">➤</button>
+            </div>
+          </div>
+        </div>
+        <!-- END AI VIEW -->
+
+        <!-- MANDI PRICES VIEW -->
+        <div class="view" id="mandi-view" style="display: none;">
+          <!-- MANDI HEADER WITH SEARCH -->
+          <div class="mandi-header">
+            <div class="search-section">
+              <input type="text" class="mandi-search" placeholder="Search crops, mandis, or trends...">
+              <span class="search-icon">🔍</span>
+            </div>
+
+            <div class="filters-section">
+              <span class="filter-pill active">Punjab</span>
+              <span class="filter-pill active">Amritsar</span>
+              <button class="settings-btn">🌐</button>
+            </div>
+          </div>
+
+          <!-- COMMODITY TABS -->
+          <div class="commodity-tabs">
+            <div class="tabs-container">
+              <button class="tab-button active">Wheat</button>
+              <button class="tab-button">Rice (Basmati)</button>
+              <button class="tab-button">Mustard</button>
+              <button class="tab-button">Cotton</button>
+              <button class="tab-button">Maize</button>
+            </div>
+            <button class="alert-button">🔔 Set Price Alert</button>
+          </div>
+
+          <!-- MAIN GRID -->
+          <div class="mandi-grid">
+            <!-- LEFT COLUMN -->
+            <div class="mandi-grid-left">
+              <!-- LIVE PRICES CARD -->
+              <div class="card mandi-prices-card">
+                <div class="card-header-mandi">
+                  <h2>Amritsar Mandi Live Prices</h2>
+                  <span class="live-badge">🟢 LIVE UPDATES</span>
+                </div>
+
+                <!-- PRICE TABLE -->
+                <div class="price-table">
+                  <div class="table-header">
+                    <div class="col-variety">Variety / Grade</div>
+                    <div class="col-price">Current Price (₹)</div>
+                    <div class="col-change">24H Change</div>
+                    <div class="col-trend">Trend</div>
+                  </div>
+
+                  <div class="table-body">
+                    <!-- Row 1: Sharbati Wheat -->
+                    <div class="table-row">
+                      <div class="col-variety">
+                        <div class="variety-indicator"></div>
+                        <div>
+                          <div class="variety-name">Sharbati Wheat</div>
+                          <div class="variety-grade">Grade: A+ Premium</div>
+                        </div>
+                      </div>
+                      <div class="col-price">₹2,450</div>
+                      <div class="col-change positive">+2.4%</div>
+                      <div class="col-trend">📈</div>
+                    </div>
+
+                    <!-- Row 2: Common Wheat -->
+                    <div class="table-row">
+                      <div class="col-variety">
+                        <div class="variety-indicator" style="background: #ef4444;"></div>
+                        <div>
+                          <div class="variety-name">Common Wheat</div>
+                          <div class="variety-grade">Grade: Standard</div>
+                        </div>
+                      </div>
+                      <div class="col-price">₹2,125</div>
+                      <div class="col-change negative">-0.8%</div>
+                      <div class="col-trend">📉</div>
+                    </div>
+
+                    <!-- Row 3: Organic Wheat -->
+                    <div class="table-row">
+                      <div class="col-variety">
+                        <div class="variety-indicator" style="background: #f59e0b;"></div>
+                        <div>
+                          <div class="variety-name">Organic Wheat</div>
+                          <div class="variety-grade">Grade: Premium</div>
+                        </div>
+                      </div>
+                      <div class="col-price">₹3,200</div>
+                      <div class="col-change neutral">0.0%</div>
+                      <div class="col-trend">➡️</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="table-footer">
+                  <a href="#" class="view-more-link">View More Varieties →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="mandi-grid-right">
+              <!-- PRICE TREND CARD -->
+              <div class="card price-trend-card">
+                <div class="trend-header">
+                  <div>
+                    <h3>Price Trend</h3>
+                    <p class="trend-subtitle">Wheat (Punjab Average)</p>
+                  </div>
+                  <div class="trend-toggle">
+                    <button class="trend-btn active">7D</button>
+                    <button class="trend-btn">30D</button>
+                  </div>
+                </div>
+
+                <div class="trend-chart">
+                  <svg viewBox="0 0 300 150" class="trend-line">
+                    <polyline points="10,120 40,100 70,80 100,90 130,60 160,40 190,50 220,30 250,20 280,35" 
+                      fill="none" stroke="#166534" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="280" cy="35" r="4" fill="#166534"/>
+                  </svg>
+                </div>
+
+                <div class="trend-footer">
+                  <span class="today-price">Today: ₹2,450</span>
+                </div>
+              </div>
+
+              <!-- PRICE PREDICTION CARD -->
+              <div class="card prediction-card">
+                <h3 class="prediction-title">Smart Curator Insight</h3>
+                <div class="prediction-label">Price Prediction</div>
+                <p class="prediction-text">Expect a 5.2% rise in Wheat prices next week due to increased export demand.</p>
+                <div class="prediction-accuracy">
+                  <span>Accuracy</span>
+                  <strong>94%</strong>
+                </div>
+              </div>
+
+              <!-- NEARBY MANDIS CARD -->
+              <div class="card nearby-mandis-card">
+                <h3>Nearby Mandi Comparison</h3>
+                <div class="mandi-list-comparison">
+                  <div class="mandi-compare-item">
+                    <div class="compare-name">Ludhiana</div>
+                    <div class="compare-price negative">₹2,400</div>
+                  </div>
+                  <div class="mandi-compare-item">
+                    <div class="compare-name">Jalandhar</div>
+                    <div class="compare-price positive">₹2,475</div>
+                  </div>
+                  <div class="mandi-compare-item home">
+                    <div class="compare-name">Amritsar (Home)</div>
+                    <div class="compare-price">₹2,450</div>
+                  </div>
+                </div>
+                <button class="float-btn">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- BOTTOM STATS SECTION -->
+          <div class="mandi-stats">
+            <div class="stat-card">
+              <div class="stat-value">1,250 MT</div>
+              <div class="stat-label">Total Volume</div>
+              <div class="stat-change positive">+12% vs yesterday</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-value">₹2,340</div>
+              <div class="stat-label">Avg Price Index</div>
+              <div class="stat-change negative">-0.5%</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-value">📈 Bullish</div>
+              <div class="stat-label">Market Sentiment</div>
+              <div class="stat-description">Strong buying interest detected</div>
+            </div>
+          </div>
+        </div>
+        <!-- END MANDI VIEW -->
+
+        <!-- MARKETPLACE VIEW -->
+        <div class="view" id="marketplace-view" style="display: none;">
+          <div class="mkt-top-search-row">
+            <div class="mkt-search-wrap">
+              <span class="mkt-search-icon">🔍</span>
+              <input
+                type="text"
+                class="mkt-search-input"
+                placeholder="Search seeds, tools, or fertilizers..."
+              />
+            </div>
+          </div>
+
+          <div class="mkt-title-row">
+            <div>
+              <h1>Agri-Marketplace</h1>
+              <p>Trade quality farm produce and essential supplies.</p>
+            </div>
+
+            <div class="mkt-buy-sell-toggle" id="mktToggle">
+              <button class="mkt-toggle-btn active">BUY</button>
+              <button class="mkt-toggle-btn">SELL</button>
+            </div>
+          </div>
+
+          <div class="mkt-main-grid">
+            <div class="mkt-left-panel">
+              <article class="mkt-card seller-card">
+                <h3>💵 Seller Dashboard</h3>
+                <div class="seller-earnings-row">
+                  <span>Total Earnings</span>
+                  <strong>₹42,850</strong>
+                </div>
+                <div class="seller-progress-track">
+                  <div class="seller-progress-fill"></div>
+                </div>
+
+                <div class="seller-stats-grid">
+                  <div class="seller-stat-box">
+                    <div class="seller-stat-label">Active Listings</div>
+                    <div class="seller-stat-value">12</div>
+                  </div>
+                  <div class="seller-stat-box">
+                    <div class="seller-stat-label">Orders</div>
+                    <div class="seller-stat-value">08</div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="mkt-card filters-card">
+                <div class="filters-title">Filter Products</div>
+
+                <div class="filter-block">
+                  <div class="filter-label">Category</div>
+                  <div class="mkt-category-pills" id="mktCategoryPills">
+                    <button class="mkt-pill active">All</button>
+                    <button class="mkt-pill">Seeds</button>
+                    <button class="mkt-pill">Tools</button>
+                    <button class="mkt-pill">Fertilizers</button>
+                  </div>
+                </div>
+
+                <div class="filter-block">
+                  <div class="filter-label">Price Range (₹)</div>
+                  <input id="mktPriceRange" class="mkt-range" type="range" min="100" max="50000" value="25000" />
+                  <div class="mkt-range-labels">
+                    <span>100</span>
+                    <span>50,000+</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="mkt-right-panel">
+              <div class="mkt-products-grid">
+                <article class="mkt-card product-card">
+                  <div class="product-image seed"></div>
+                  <span class="product-badge">Premium</span>
+                  <div class="product-info-row">
+                    <h3>High-Yield Wheat Seeds</h3>
+                    <strong>₹850</strong>
+                  </div>
+                  <p class="product-sub">Organic Grade A • 5kg</p>
+                  <p class="product-rating">⭐⭐⭐⭐⭐ <span>(124 Reviews)</span></p>
+                  <button class="add-cart-btn" data-price="850">Add to Cart</button>
+                </article>
+
+                <article class="mkt-card product-card">
+                  <div class="product-image tool"></div>
+                  <div class="product-info-row">
+                    <h3>Ergo-Grip Tool Kit</h3>
+                    <strong>₹2,499</strong>
+                  </div>
+                  <p class="product-sub">Carbon Steel • 3 Pieces</p>
+                  <p class="product-rating">⭐⭐⭐⭐ <span>(48 Reviews)</span></p>
+                  <button class="add-cart-btn" data-price="2499">Add to Cart</button>
+                </article>
+
+                <article class="mkt-card product-card">
+                  <div class="product-image fertilizer"></div>
+                  <div class="product-info-row">
+                    <h3>Bio-Boost Fertilizer</h3>
+                    <strong>₹1,200</strong>
+                  </div>
+                  <p class="product-sub">Nitrogen Rich • 10kg</p>
+                  <p class="product-rating">⭐⭐⭐⭐⭐ <span>(89 Reviews)</span></p>
+                  <button class="add-cart-btn" data-price="1200">Add to Cart</button>
+                </article>
+
+                <article class="mkt-card product-card">
+                  <div class="product-image sensor"></div>
+                  <div class="product-info-row">
+                    <h3>Soil-Sense Pro</h3>
+                    <strong>₹4,999</strong>
+                  </div>
+                  <p class="product-sub">IoT Sensor • Weatherproof</p>
+                  <p class="product-rating">⭐⭐⭐⭐ <span>(21 Reviews)</span></p>
+                  <button class="add-cart-btn" data-price="4999">Add to Cart</button>
+                </article>
+              </div>
+
+              <button class="mkt-cart-fab" id="mktCartFab" title="Cart">
+                🛒
+                <span class="mkt-cart-badge" id="mktCartBadge">3</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="list-produce-head">
+            <h2>List Your Produce</h2>
+            <p>Connect directly with buyers and wholesalers across the country.</p>
+          </div>
+
+          <div class="mkt-card produce-form-card">
+            <div class="produce-upload-panel">
+              <div class="upload-title">Product Image</div>
+              <button class="upload-box" id="uploadBox" type="button">
+                <span class="upload-icon">📷</span>
+                <span class="upload-text">Tap to upload</span>
+                <span class="upload-sub">High resolution JPG or PNG</span>
+              </button>
+              <input type="file" id="productImageInput" accept="image/png,image/jpeg" hidden />
+            </div>
+
+            <form class="produce-fields-panel" id="produceForm">
+              <label class="field-label" for="productName">Product Name</label>
+              <input id="productName" type="text" placeholder="e.g. Fresh Organic Tomatoes" />
+
+              <div class="field-row-2">
+                <div>
+                  <label class="field-label" for="productPrice">Price (₹)</label>
+                  <input id="productPrice" type="number" placeholder="0.00" />
+                </div>
+                <div>
+                  <label class="field-label" for="productQty">Quantity (kg)</label>
+                  <input id="productQty" type="number" placeholder="100" />
+                </div>
+              </div>
+
+              <label class="field-label" for="productCategory">Category</label>
+              <select id="productCategory">
+                <option>Vegetables</option>
+                <option>Fruits</option>
+                <option>Grains</option>
+                <option>Pulses</option>
+              </select>
+
+              <button class="publish-btn" type="submit">Publish Listing 🚀</button>
+            </form>
+          </div>
+        </div>
+        <!-- END MARKETPLACE VIEW -->
+
+        <!-- TRANSPORT VIEW -->
+        <div class="view" id="transport-view" style="display: none;">
+          <div class="transport-header-search">
+            <div class="transport-search-wrap">
+              <span class="transport-search-icon">🔍</span>
+              <input type="text" class="transport-search" placeholder="Search routes, trucks, or history..." />
+            </div>
+          </div>
+
+          <div class="transport-map-layout">
+            <div class="map-background-layer"></div>
+            <div class="map-readability-overlay"></div>
+
+            <div class="transport-overlay-grid">
+              <!-- LEFT STACK -->
+              <div class="transport-left-stack">
+                <div class="transport-card route-details-card">
+                  <div class="transport-card-title-row">
+                    <h3>Route Details</h3>
+                    <span class="route-icon">🛣️</span>
+                  </div>
+
+                  <div class="route-field-group">
+                    <label>PICKUP POINT</label>
+                    <div class="route-field">Anaj Mandi, Khanna, Punjab</div>
+                  </div>
+
+                  <div class="route-field-group">
+                    <label>DELIVERY DESTINATION</label>
+                    <div class="route-field">Delhi Cold Storage, Azadpur</div>
+                  </div>
+                </div>
+
+                <div class="transport-card select-vehicle-card">
+                  <div class="transport-card-title-row">
+                    <h3>Select Vehicle</h3>
+                  </div>
+
+                  <div class="vehicle-options" id="vehicle-options">
+                    <button class="vehicle-option selected" data-fare="1200">
+                      <div class="vehicle-main">
+                        <div class="vehicle-icon">🚜</div>
+                        <div>
+                          <div class="vehicle-name">Tractor Trolley</div>
+                          <div class="vehicle-meta">2–3 Tons • Local</div>
+                          <div class="vehicle-time">Est. 45 min</div>
+                        </div>
+                      </div>
+                      <div class="vehicle-price">₹1,200</div>
+                    </button>
+
+                    <button class="vehicle-option" data-fare="1850">
+                      <div class="vehicle-main">
+                        <div class="vehicle-icon">🚚</div>
+                        <div>
+                          <div class="vehicle-name">Mini Truck (Chota Hathi)</div>
+                          <div class="vehicle-meta">1.5 Tons • Quick</div>
+                          <div class="vehicle-time">Est. 30 min</div>
+                        </div>
+                      </div>
+                      <div class="vehicle-price">₹1,850</div>
+                    </button>
+
+                    <button class="vehicle-option" data-fare="14200">
+                      <div class="vehicle-main">
+                        <div class="vehicle-icon">🚛</div>
+                        <div>
+                          <div class="vehicle-name">10-Wheeler Truck</div>
+                          <div class="vehicle-meta">15–20 Tons • Interstate</div>
+                          <div class="vehicle-time">Est. 2 hours</div>
+                        </div>
+                      </div>
+                      <div class="vehicle-price">₹14,200</div>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- RIGHT STACK -->
+              <div class="transport-right-stack">
+                <div class="transport-card load-fare-card">
+                  <div class="load-spec-pane">
+                    <h3>Load Specifications</h3>
+
+                    <div class="load-field-group">
+                      <label for="cropType">Crop Type</label>
+                      <select id="cropType" class="load-select">
+                        <option selected>Wheat (Kanak)</option>
+                        <option>Basmati Rice</option>
+                        <option>Mustard</option>
+                        <option>Maize</option>
+                      </select>
+                    </div>
+
+                    <div class="load-field-group">
+                      <div class="weight-row">
+                        <label for="weightRange">Approx Weight (Quintals)</label>
+                        <strong class="weight-pill"><span id="weightValue">25</span> Qtl</strong>
+                      </div>
+                      <input id="weightRange" class="weight-slider" type="range" min="5" max="100" value="25" />
+                    </div>
+                  </div>
+
+                  <div class="fare-card">
+                    <div class="fare-title">Estimated Total Fare <span class="fare-info">i</span></div>
+                    <div class="fare-amount" id="fareAmount">₹1,200.00</div>
+                    <button class="confirm-booking-btn" id="confirmBookingBtn">Confirm Booking</button>
+                  </div>
+                </div>
+
+                <div class="transport-bottom-right-grid">
+                  <div class="transport-card driver-card">
+                    <h3>Your Driver</h3>
+                    <div class="driver-main">
+                      <div class="driver-avatar">HS</div>
+                      <div>
+                        <div class="driver-name">Harpreet Singh</div>
+                        <div class="driver-meta">⭐ 4.9 • 240+ Trips</div>
+                      </div>
+                    </div>
+                    <div class="driver-actions">
+                      <button class="driver-action-btn">Call</button>
+                      <button class="driver-action-btn">Message</button>
+                    </div>
+                  </div>
+
+                  <div class="transport-card booking-status-card">
+                    <div class="booking-header-row">
+                      <h3>Booking Status</h3>
+                      <span class="status-badge-progress">IN PROGRESS</span>
+                    </div>
+
+                      <div class="status-line">
+                        <div class="status-line-progress"></div>
+                      </div>
+
+                      <div class="status-steps">
+                        <div class="status-step done">
+                          <span class="status-dot">✓</span>
+                          <span>Booked</span>
+                        </div>
+                        <div class="status-step done">
+                          <span class="status-dot">✓</span>
+                          <span>On Way</span>
+                        </div>
+                        <div class="status-step pending">
+                          <span class="status-dot">◌</span>
+                          <span>Loading</span>
+                        </div>
+                        <div class="status-step pending">
+                          <span class="status-dot">◌</span>
+                          <span>Delivered</span>
+                        </div>
+                      </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="transport-float-settings" title="Filters">🎚️</button>
+          </div>
+        </div>
+        <!-- END TRANSPORT VIEW -->
+
+        <!-- LABOUR VIEW -->
+        <div class="view" id="labour-view" style="display: none;">
+          <div class="labour-top-search-row">
+            <div class="labour-search-wrap">
+              <span class="labour-search-icon">🔍</span>
+              <input type="text" class="labour-search-input" placeholder="Search for help..." />
+            </div>
+
+            <div class="labour-top-actions">
+              <button class="labour-icon-btn" aria-label="Notifications">🔔</button>
+              <button class="labour-avatar-btn" aria-label="Profile">👨🏽</button>
+            </div>
+          </div>
+
+          <div class="labour-title-block">
+            <h1>Hire Skilled Labour</h1>
+            <p>Scale your agricultural workforce with vetted professionals.</p>
+          </div>
+
+          <div class="labour-step-row">
+            <span class="step-index active">1</span>
+            <h2>Select Work Type</h2>
+          </div>
+
+          <div class="worktype-grid" id="workTypeGrid">
+            <button class="worktype-card active">
+              <span class="worktype-icon">🚜</span>
+              <span>Harvesting</span>
+            </button>
+            <button class="worktype-card">
+              <span class="worktype-icon">📦</span>
+              <span>Loading</span>
+            </button>
+            <button class="worktype-card">
+              <span class="worktype-icon">🌱</span>
+              <span>Sowing</span>
+            </button>
+            <button class="worktype-card">
+              <span class="worktype-icon">🧪</span>
+              <span>Spraying</span>
+            </button>
+          </div>
+
+          <div class="labour-step-row between">
+            <div class="step-left">
+              <span class="step-index">2</span>
+              <h2>Choose Workers</h2>
+            </div>
+            <a href="#" class="view-all-workers">View All →</a>
+          </div>
+
+          <div class="labour-worker-grid" id="workerGrid">
+            <article class="worker-card selected" data-worker="Ramesh Kumar" data-rate="650/day">
+              <div class="worker-head">
+                <div class="worker-avatar">👨🏽</div>
+                <div>
+                  <h3>Ramesh Kumar</h3>
+                  <p>⭐ 4.8 (124 reviews)</p>
+                </div>
+                <span class="top-rated-badge">Top Rated</span>
+              </div>
+              <div class="worker-meta-row"><span>Experience</span><strong>5+ Years</strong></div>
+              <div class="worker-meta-row"><span>Daily Rate</span><strong class="rate">₹650/day</strong></div>
+              <button class="select-worker-btn">Select Worker</button>
+            </article>
+
+            <article class="worker-card" data-worker="Sunita Devi" data-rate="720/day">
+              <div class="worker-head">
+                <div class="worker-avatar">👩🏽</div>
+                <div>
+                  <h3>Sunita Devi</h3>
+                  <p>⭐ 4.9 (89 reviews)</p>
+                </div>
+              </div>
+              <div class="worker-meta-row"><span>Experience</span><strong>7+ Years</strong></div>
+              <div class="worker-meta-row"><span>Daily Rate</span><strong class="rate">₹720/day</strong></div>
+              <button class="select-worker-btn">Select Worker</button>
+            </article>
+
+            <article class="worker-card" data-worker="Amir Khan" data-rate="600/day">
+              <div class="worker-head">
+                <div class="worker-avatar">👨🏾</div>
+                <div>
+                  <h3>Amir Khan</h3>
+                  <p>⭐ 4.7 (56 reviews)</p>
+                </div>
+              </div>
+              <div class="worker-meta-row"><span>Experience</span><strong>4+ Years</strong></div>
+              <div class="worker-meta-row"><span>Daily Rate</span><strong class="rate">₹600/day</strong></div>
+              <button class="select-worker-btn">Select Worker</button>
+            </article>
+          </div>
+
+          <div class="labour-main-booking-grid">
+            <div class="labour-left-booking">
+              <button class="field-advice-btn">Get Field Advice</button>
+
+              <div class="labour-card date-time-card">
+                <div class="labour-step-row compact">
+                  <span class="step-index">3</span>
+                  <h2>Date &amp; Time</h2>
+                </div>
+
+                <div class="mini-calendar" id="miniCalendar">
+                  <span>28</span><span>29</span><span>30</span><span>1</span><span>2</span><span>3</span><span>4</span>
+                  <button class="calendar-day selected">5</button>
+                  <button class="calendar-day">6</button>
+                  <button class="calendar-day">7</button>
+                  <button class="calendar-day">8</button>
+                  <button class="calendar-day">9</button>
+                  <button class="calendar-day">10</button>
+                  <button class="calendar-day">11</button>
+                </div>
+
+                <div class="time-fields-row">
+                  <div>
+                    <label>Shift Start</label>
+                    <input value="08:00 AM" readonly />
+                  </div>
+                  <div>
+                    <label>Duration</label>
+                    <select>
+                      <option>8 Hours</option>
+                      <option>6 Hours</option>
+                      <option>10 Hours</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="labour-card booking-summary-card">
+              <div class="labour-step-row compact">
+                <span class="step-index active">4</span>
+                <h2>Booking Summary</h2>
+              </div>
+
+              <div class="summary-worker-box">
+                <div class="worker-avatar">👨🏽</div>
+                <div>
+                  <span class="summary-label">Worker</span>
+                  <strong id="summaryWorkerName">Ramesh Kumar</strong>
+                </div>
+              </div>
+
+              <div class="summary-row-2">
+                <div class="summary-chip">
+                  <span class="summary-label">Service</span>
+                  <strong id="summaryService">Harvesting</strong>
+                </div>
+                <div class="summary-chip">
+                  <span class="summary-label">Date</span>
+                  <strong id="summaryDate">Oct 15, 2023</strong>
+                </div>
+              </div>
+
+              <div class="summary-payment-box">
+                <span>Total Payment</span>
+                <strong id="summaryPayment">₹650.00</strong>
+                <span class="tax-chip">Inc. Taxes</span>
+              </div>
+
+              <button class="confirm-labour-btn" id="confirmLabourBtn">Confirm Booking</button>
+            </div>
+          </div>
+
+          <div class="active-bookings-head">
+            <h2>Active Bookings</h2>
+            <span class="onsite-badge">2 Workers On-Site</span>
+          </div>
+
+          <div class="active-bookings-grid">
+            <article class="active-booking-card running">
+              <div class="worker-avatar">👩🏽</div>
+              <div class="active-booking-content">
+                <h3>Sunita Devi</h3>
+                <p>In Progress: Sowing (North Field)</p>
+                <div class="active-booking-meta">🟢 04:22:15 &nbsp;&nbsp; Started 07:30 AM</div>
+              </div>
+              <div class="active-booking-actions">
+                <button>📞</button>
+                <button>💬</button>
+              </div>
+            </article>
+
+            <article class="active-booking-card">
+              <div class="worker-avatar">👨🏾</div>
+              <div class="active-booking-content">
+                <h3>Amir Khan</h3>
+                <p>Upcoming: Loading (Barn B)</p>
+                <div class="active-booking-meta">🕒 Starts in 2h 45m</div>
+              </div>
+              <div class="active-booking-actions">
+                <button>⋮</button>
+              </div>
+            </article>
+          </div>
+        </div>
+        <!-- END LABOUR VIEW -->
+
+        <!-- WALLET VIEW -->
+        <div class="view" id="wallet-view" style="display: none;">
+          <header class="view-header">
+            <h1>My Wallet</h1>
+            <p>Manage your account balance and transactions</p>
+          </header>
+
+          <div class="wallet-full-view">
+            <div class="card">
+              <div style="text-align: center; padding: 40px;">
+                <div style="font-size: 48px; font-weight: 700; color: #166534; margin-bottom: 8px;">₹14,580.00</div>
+                <p style="color: #9ca3af; margin-bottom: 24px;">Current Balance</p>
+                <button class="card-button">Add Funds</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- END WALLET VIEW -->
+
+      </main>
+    </div>
+  </body>
+</html>

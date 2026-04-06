@@ -1,0 +1,289 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #101016;
+  background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%);
+}
+
+.role-select-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  padding: 40px 20px;
+  text-align: center;
+  gap: 24px;
+}
+
+/* ==================== SUCCESS BADGE ==================== */
+
+.success-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: #166534;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* ==================== HEADER SECTION ==================== */
+
+.header-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.main-heading {
+  font-size: clamp(36px, 6vw, 48px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.subheading {
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.6;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+/* ==================== CARDS GRID ==================== */
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  width: 100%;
+  max-width: 1120px;
+  margin: 20px auto;
+}
+
+.role-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 28px;
+  border: 2px solid transparent;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+  cursor: pointer;
+}
+
+.role-card:not(.locked):hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+.role-card.selected {
+  border-color: #166534;
+  background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+  box-shadow: 0 12px 32px rgba(22, 101, 52, 0.15);
+}
+
+.role-card.selected:hover {
+  box-shadow: 0 16px 40px rgba(22, 101, 52, 0.2);
+}
+
+.role-card.locked {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.role-card.locked:hover {
+  transform: none;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* ==================== CARD HEADER & ICON ==================== */
+
+.card-header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.card-icon-wrapper {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  background: rgba(220, 252, 231, 0.8);
+}
+
+.buyer-icon {
+  background: rgba(252, 231, 243, 0.8);
+}
+
+/* ==================== CARD CONTENT ==================== */
+
+.card-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.card-description {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ==================== CARD BUTTON ==================== */
+
+.card-button {
+  height: 44px;
+  border: none;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.farmer-button {
+  background: #166534;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(22, 101, 52, 0.18);
+}
+
+.farmer-button:hover {
+  background: #145236;
+  box-shadow: 0 12px 28px rgba(22, 101, 52, 0.25);
+  transform: translateY(-1px);
+}
+
+.farmer-button:active {
+  transform: translateY(0);
+}
+
+.locked-button {
+  background: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.btn-arrow {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ==================== BADGES ==================== */
+
+.selected-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #166534;
+  background: #dcfce7;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.lock-badge {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: #9ca3af;
+  margin-top: 4px;
+}
+
+/* ==================== HELP SECTION ==================== */
+
+.help-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 14px;
+  color: #166534;
+  font-weight: 500;
+}
+
+.help-icon {
+  font-size: 16px;
+}
+
+/* ==================== RESPONSIVE ==================== */
+
+@media (max-width: 1024px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 768px) {
+  .role-select-container {
+    padding: 30px 16px;
+    gap: 20px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  .main-heading {
+    font-size: 32px;
+  }
+
+  .role-card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .role-select-container {
+    padding: 20px 12px;
+  }
+
+  .main-heading {
+    font-size: 28px;
+  }
+
+  .subheading {
+    font-size: 14px;
+  }
+
+  .card-title {
+    font-size: 18px;
+  }
+
+  .card-description {
+    font-size: 13px;
+  }
+}
